@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_color" />
+
+    <!-- You can insert your own image assets here -->
+    <item
+     android:width="320dp"
+    android:height="150dp"
+    android:gravity="center"
+    android:drawable="@drawable/spendly"
+    >
+        <!-- <bitmap android:src="@drawable/spendly" android:gravity="center" /> -->
+    </item>
+
+   <item
+        android:width="100dp"
+        android:height="100dp"
+        android:gravity="center|bottom"
+        android:bottom="60dp"
+        android:drawable="@drawable/simple_dots_spinner">
+    </item>
+
+</layer-list>
